@@ -128,6 +128,18 @@ div#img3{
     height: 300px;
 }
 
+div#img7{
+    background-image: url('./imagemmobile/7.jpeg');
+    background-position: center center;
+    height: 300px;
+}
+
+div#img4{
+    background-image: url('./imagemmobile/4.jpeg');
+    background-position: center center;
+    height: 300px;
+}
+
 div#img12{
     background-image:url('./imagemmobile/12.1.jpeg');
     background-position: center right;
