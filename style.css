@@ -52,7 +52,7 @@ div#navegacao{
     align-content: center;
 }
 div.item{
-    border: 1px solid white;
+    border: 0px solid white;
     flex: auto;
 }
 a{
@@ -65,8 +65,14 @@ main{
     flex: 1;
 }
 
+main section#sobre{
+    /*background-color: rgb(154, 185, 154);*/
+    background-color: #72ab6a;
+    color: white;
+}
+
 div#principal{
-    margin-top: 100px;
+    margin-top: 50px;
 }
 
 .conteudo{
@@ -100,7 +106,7 @@ div#lista{
 }
 div#lista h3{
     list-style: none;
-    color: #54684e;
+    color: #3a8323;
     font-weight: bold;
 }
 div#lista p{
