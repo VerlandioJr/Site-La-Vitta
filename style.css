@@ -129,6 +129,7 @@ div#lista{
     
 }
 div#lista h3{
+    text-align: center;
     list-style: none;
     color: #9e0808;
     font-weight: bold;
