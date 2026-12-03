@@ -87,12 +87,21 @@ main section#sobre{
     /*background-color: rgb(154, 185, 154);*/
     background-color: #72ab6a;
     color: white;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
 }
 
 main section#ambiente{
     /*background-color: rgb(154, 185, 154);*/
     background-color: #72ab6a;
     color: white;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+main section#cardapio{
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
+}
+main section#contato{
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
 }
 
 div#principal{
