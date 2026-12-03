@@ -194,26 +194,26 @@ a#link{
     color: white;
 }
 
-div#contato{
+div#contatos{
     display: block;
     margin: 20px;
     text-align: center;
 }
 
-div#contato li{
+div#contatos li{
     display: inline-block;
     list-style-type: none;
     text-decoration: none;
 }
 
-div#contato img{
+div#contatos img{
     border-radius: 10px;
     width: 70px;
     box-shadow: 2px 2px rgba(0, 0, 0, 0.336);
     box-sizing: border-box;
 }
 
-div#contato img:hover{
+div#contatos img:hover{
     border: 2px solid rgba(255, 255, 255, 0.61);
     transform: translate(-3px, -3px);
     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.61);
