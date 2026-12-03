@@ -19,11 +19,16 @@
     padding:0px;
     box-sizing: border-box;
 }
+html{
+    scroll-behavior: smooth;
+}
+
 body{
     background-color: rgb(255, 255, 255);
     min-height: 100vh;
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    padding-bottom: 70px;
 }
 
 header{
@@ -31,6 +36,7 @@ header{
     text-align: center;
     background-color: white;
     color: #54684e;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
 }
 header h1{
     font-size: 3em;
@@ -42,23 +48,38 @@ header img{
     background-position: center;
 }
 
-nav{
-    background-color: #72ab6a;
-    padding: 0px;
+.menu-inferior {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+
+    background-color: #fff;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.15);
+
+    z-index: 1000;
 }
-div#navegacao{
-    display: flex;
-    flex-flow: row wrap;
-    align-content: center;
-}
-div.item{
-    border: 0px solid white;
-    flex: auto;
-}
-a{
-    padding: 2px;
-    color: black;
+
+.menu-inferior a {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    justify-items: center;
+    align-items: center;
+
     text-decoration: none;
+    background-color: white;
+    color: #069a0e;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 5px;
+}
+
+.menu-inferior a:hover {
+    background-color: #aae3a7;
 }
 
 main{
@@ -66,6 +87,12 @@ main{
 }
 
 main section#sobre{
+    /*background-color: rgb(154, 185, 154);*/
+    background-color: #72ab6a;
+    color: white;
+}
+
+main section#ambiente{
     /*background-color: rgb(154, 185, 154);*/
     background-color: #72ab6a;
     color: white;
@@ -79,7 +106,7 @@ div#principal{
     padding: 10px;
     height: auto;
 }
-.conteudo h2{
+.conteudo h2,h3{
     padding-bottom: 5px;
     color: #720808;
     text-align: left;
