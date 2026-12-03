@@ -106,7 +106,7 @@ div#lista{
 }
 div#lista h3{
     list-style: none;
-    color: #3a8323;
+    color: #9e0808;
     font-weight: bold;
 }
 div#lista p{
@@ -136,6 +136,12 @@ div#img7{
 
 div#img4{
     background-image: url('./imagemmobile/4.jpeg');
+    background-position: center center;
+    height: 300px;
+}
+
+div#img11{
+    background-image: url('./imagemmobile/11.jpeg');
     background-position: center center;
     height: 300px;
 }
