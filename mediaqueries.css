@@ -20,6 +20,7 @@ body{
 }
 
 header{
+    height: 100%;
     padding: 30px;
     text-align: center;
     background-color: white;
@@ -30,18 +31,23 @@ header h1{
     font-size: 3em;
     text-shadow: 10px 0px 2px #69975952;
 }
-header img{
-    width: 100%;
-    height: 150px;
-    background-position: center;
-}
 
-header .imagem#logo{
+header.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+header .texto{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+header .logo{
     width: 100%;
-    height: 150px;
-    background-image: url('./imagemmobile/logo.png');
-    background-position: center;
+    height: 100%;
+    background-image: url('./imagem/3.jpeg');
     background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .menu-inferior {
