@@ -1,13 +1,8 @@
 @charset "UTF-8";
 
-:root{
-    --cor0: #8bcb78;
-    --cor1: #54684e;
-    --cor2: #6abd50;
-    --cor3: #383d36;
-    --cor4: #283324; 
-    --cor5: #720808;
-}
+@media screen and (max-width: 600px) {
+ 
+
 ::-webkit-scrollbar{
     width: 0px;
     height: 0px;
@@ -236,4 +231,5 @@ footer{
     background-color: black;
     color: white;
     text-align: center;
+}
 }

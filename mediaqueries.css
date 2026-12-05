@@ -9,24 +9,231 @@ Desktop: 992px until 1200px
 Large Desktop: over 1200px
 */
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 601px) {
     
-nav{
-    background-color: #72ab6a;
-    padding: 0px;
+body{
+    background-color: rgb(255, 255, 255);
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    padding-bottom: 70px;
 }
-div#navegacao{
+
+header{
+    padding: 30px;
+    text-align: center;
+    background-color: white;
+    color: #54684e;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
+}
+header h1{
+    font-size: 3em;
+    text-shadow: 10px 0px 2px #69975952;
+}
+header img{
+    width: 100%;
+    height: 150px;
+    background-position: center;
+}
+
+header .imagem#logo{
+    width: 100%;
+    height: 150px;
+    background-image: url('./imagemmobile/logo.png');
+    background-position: center;
+    background-size: cover;
+}
+
+.menu-inferior {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    align-content: center;
+
+    background-color: #fff;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.15);
+
+    z-index: 1000;
 }
-div.item{
-    border: 1px solid white;
-    flex: auto;
-}
-a{
-    padding: 2px;
-    color: black;
+
+.menu-inferior a {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    justify-items: center;
+    align-items: center;
+
     text-decoration: none;
+    background-color: white;
+    color: #069a0e;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 5px;
+}
+
+.menu-inferior a:hover {
+    background-color: #aae3a7;
+}
+
+main{
+    flex: 1;
+}
+
+main section#sobre{
+    /*background-color: rgb(154, 185, 154);*/
+    background-color: #72ab6a;
+    color: white;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+main section#ambiente{
+    /*background-color: rgb(154, 185, 154);*/
+    background-color: #72ab6a;
+    color: white;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+main section#cardapio{
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
+}
+main section#contato{
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+div#principal{
+    margin-top: 50px;
+}
+
+.conteudo{
+    padding: 10px;
+    height: auto;
+}
+.conteudo h2,h3{
+    padding-bottom: 5px;
+    color: #720808;
+    text-align: left;
+}
+
+.conteudo p{
+    padding: 5px;
+}
+
+strong{
+    color: #72ab6a;
+}
+strong.produto{
+    color: #720808;
+}
+
+div#lista{
+    list-style: none;
+    border: 1px solid black;
+    margin-bottom: 5px;
+    border-radius: 10px;
+    text-align: center;
+    
+}
+div#lista h3{
+    text-align: center;
+    list-style: none;
+    color: #9e0808;
+    font-weight: bold;
+}
+div#lista p{
+    padding-bottom: 5px;
+}
+
+.imagem{
+    width: 100%;
+    background-color: rgb(30, 27, 27);
+    color: white;
+    box-shadow: 2px rgba(17, 17, 17, 0.803);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+div#img3{
+    background-image: url('./imagemmobile/3.1.jpeg');
+    background-position: center;
+    height: 300px;
+}
+
+div#img7{
+    background-image: url('./imagemmobile/7.jpeg');
+    background-position: center center;
+    height: 300px;
+}
+
+div#img4{
+    background-image: url('./imagemmobile/4.jpeg');
+    background-position: center center;
+    height: 300px;
+}
+
+div#img11{
+    background-image: url('./imagemmobile/11.jpeg');
+    background-position: center center;
+    height: 300px;
+}
+
+div#img12{
+    background-image:url('./imagemmobile/12.1.jpeg');
+    background-position: center right;
+    height: 300px;
+}
+
+div#cardapio{
+    width: 70%;
+    height: 40px;
+    background-color: #720808;
+    margin: 0px 0px 5px 55px;
+    border: 1px solid rgba(0, 0, 0, 0.345);
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+}
+
+a#link{
+    color: white;
+}
+
+div#contatos{
+    display: block;
+    margin: 20px;
+    text-align: center;
+}
+
+div#contatos li{
+    display: inline-block;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+div#contatos img{
+    border-radius: 10px;
+    width: 70px;
+    box-shadow: 2px 2px rgba(0, 0, 0, 0.336);
+    box-sizing: border-box;
+}
+
+div#contatos img:hover{
+    border: 2px solid rgba(255, 255, 255, 0.61);
+    transform: translate(-3px, -3px);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.61);
+    transition: transform 0.5s, border 1s;
+}
+
+div#local{
+    display: block;
+    margin: 5px;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
 }
 }
