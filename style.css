@@ -46,7 +46,7 @@ header h1{
     display: grid;
     grid-template-columns: repeat(5, 1fr);
 
-    background-color: #fff;
+    background-color: transparent;
     box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.15);
 
     z-index: 1000;
@@ -62,12 +62,21 @@ header h1{
     background-color: white;
     color: #069a0e;
     font-weight: bold;
-    font-size: 12px;
-    padding: 5px;
+    font-size: 15px;
+    padding: 10px;
 }
 
 .menu-inferior a:hover {
     background-color: #aae3a7;
+}
+
+.acesso{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    justify-items: center;
+    align-items: center;
+    border: 1px solid rgba(0, 87, 20, 0.292);
+    border-radius: 10px;
 }
 
 main{
