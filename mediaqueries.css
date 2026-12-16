@@ -97,6 +97,11 @@ main{
     background-color: white;
 }
 
+#video{
+    visibility: hidden;
+    width: 0px;
+}
+
 main section#sobre{
     /*background-color: rgb(154, 185, 154);*/
     background-color: #72ab6a;
@@ -324,6 +329,11 @@ main{
     margin: 0 auto;
     background-color: white;
     box-shadow: outset 0px 8px 0px 8px rgba(0, 0, 0, 0.15);
+}
+
+#video{
+    visibility: hidden;
+    width: 0px;
 }
 
 main section#sobre{

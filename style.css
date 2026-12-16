@@ -94,6 +94,34 @@ main{
     flex: 1;
 }
 
+.container-topo{
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+}
+
+.topo{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    margin: 2px;
+    padding: 10px;
+    height: auto;
+}
+
+.topo h2,h3{
+    padding-bottom: 5px;
+    color: #720808;
+    text-align: left;
+}
+
+.topo p{
+    padding: 5px;
+}
+
+
 main section#sobre{
     /*background-color: rgb(154, 185, 154);*/
     background-color: #72ab6a;
@@ -113,10 +141,6 @@ main section#cardapio{
 }
 main section#contato{
     box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
-}
-
-div#principal{
-    margin-top: 50px;
 }
 
 .conteudo{
