@@ -97,6 +97,20 @@ main{
     background-color: white;
 }
 
+.topo{
+    padding: 10px;
+    height: auto;
+}
+.topo h2,h3{
+    padding-bottom: 5px;
+    color: #720808;
+    text-align: left;
+}
+
+.topo p{
+    padding: 5px;
+}
+
 #video{
     visibility: hidden;
     width: 0px;
@@ -329,6 +343,20 @@ main{
     margin: 0 auto;
     background-color: white;
     box-shadow: outset 0px 8px 0px 8px rgba(0, 0, 0, 0.15);
+}
+
+.topo{
+    padding: 10px;
+    height: auto;
+}
+.topo h2,h3{
+    padding-bottom: 5px;
+    color: #720808;
+    text-align: left;
+}
+
+.topo p{
+    padding: 5px;
 }
 
 #video{
